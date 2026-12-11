@@ -48,7 +48,7 @@ if (preg_match('#^capteurs/([0-9]+)$#', $chemin, $correspondance)) {
     }
 
     // L'identifiant a le bon format, mais aucun capteur ne le possède.
-    repondreJson(['erreur' => 'Capteur introuvable.', 'id' => $id], 404);
+    repondreJson(['erreur' => 'Capteur introuvable.'], 404);
 }
 
 // Toute autre adresse n'est pas une route connue de cette API.
